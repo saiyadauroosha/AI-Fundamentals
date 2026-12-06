@@ -1,0 +1,16 @@
+AI Fundamentals: Search Puzzles
+
+N-Queens (n=8): 92 solutions
+First solution (column per row): [0, 4, 7, 5, 2, 6, 1, 3]
+
+Lights Out (3 x 3; True means on)
+  [False, True, False]
+  [True, True, True]
+  [False, True, False]
+Shortest solution (zero-based row, column): [(1, 1)]
+Solved after applying moves: True
+
+Identical disks (length=5, disks=3): [(1, 3), (0, 1), (2, 4), (1, 2)]
+Shortest move count: 4
+Distinct disks (length=5, disks=3): [(1, 3), (2, 1), (0, 2), (2, 4), (1, 2)]
+Shortest move count: 5
